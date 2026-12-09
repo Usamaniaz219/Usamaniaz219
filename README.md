@@ -26,7 +26,7 @@ I build production-minded AI systems, from document-grounded chat and multi-agen
 | [**Compliance Assurance Engine**](https://github.com/Usamaniaz219/CompAssureEngine) | Audits video content against brand and regulatory rules and returns PASS/FAIL with the violations it found. | LangGraph · Azure Video Indexer · Azure OpenAI · Azure AI Search |
 | [**AI News Collector**](https://github.com/Usamaniaz219/ai_news_collector) | Three LLM agents scrape, summarize, and rank AI news, then email a personalized daily digest. | Multi-agent · PostgreSQL · Playwright · Docker |
 | [**Dino2Vision**](https://github.com/Usamaniaz219/Dino2Vision) | A framework for fine-tuning DINOv2 on classification and segmentation tasks. | PyTorch · timm · W&B / MLflow |
-| [**Domain-Specific Semantic RAG**](https://github.com/Usamaniaz219/Domain-Specific-Sementic-Rag-System) | A RAG system with query transformation, semantic routing, and hybrid retrieval. | Hybrid search · Reranking · Multi-LLM |
+| [**Domain-Specific Semantic RAG**](https://github.com/Usamaniaz219/domain-specific-semantic-rag) | A RAG system with query transformation, semantic routing, and hybrid retrieval. | Hybrid search · Reranking · Multi-LLM |
 | [**Virtual Try-On**](https://github.com/Usamaniaz219/virtual-tryon_project) | A full-stack app that puts clothing onto a person's photo. | Next.js · FastAPI · ComfyUI · GroundingDINO + SAM |
 
 ## Tech stack
