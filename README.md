@@ -44,13 +44,6 @@ I build production-minded AI systems, from document-grounded chat and multi-agen
 - 🌱 Building remote **MCP servers** and MCP apps for Claude and ChatGPT
 - 📚 Going deeper on AI deployment engineering and production Git workflows
 
-## GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Usamaniaz219&show_icons=true&hide_border=true&count_private=true" height="160" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Usamaniaz219&layout=compact&hide_border=true" height="160" alt="Top languages">
-</p>
-
 ---
 
 <p align="center">Open to AI/ML engineering roles and collaborations. Feel free to reach out.</p>
