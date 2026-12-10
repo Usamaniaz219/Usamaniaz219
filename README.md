@@ -24,10 +24,11 @@ I build production-minded AI systems, from document-grounded chat and multi-agen
 | --- | --- | --- |
 | [**Grounded Doc Chat**](https://github.com/Usamaniaz219/grounded-doc-chat) | Chat with your documents. Answers are grounded only in your uploads, with per-session isolation. | Docling · Milvus · Cross-encoder reranking · NeMo Guardrails · FastAPI |
 | [**Compliance Assurance Engine**](https://github.com/Usamaniaz219/CompAssureEngine) | Audits video content against brand and regulatory rules and returns PASS/FAIL with the violations it found. | LangGraph · Azure Video Indexer · Azure OpenAI · Azure AI Search |
-| [**AI News Collector**](https://github.com/Usamaniaz219/ai_news_collector) | Three LLM agents scrape, summarize, and rank AI news, then email a personalized daily digest. | Multi-agent · PostgreSQL · Playwright · Docker |
+| [**AI News Collector**](https://github.com/Usamaniaz219/ai_news_collector) | Scrapes AI news from YouTube, Anthropic and OpenAI; three LLM agents summarize it, rank it against your interests, and email a daily digest. | Multi-agent · PostgreSQL · Playwright · Docker |
 | [**Dino2Vision**](https://github.com/Usamaniaz219/Dino2Vision) | A framework for fine-tuning DINOv2 on classification and segmentation tasks. | PyTorch · timm · W&B / MLflow |
 | [**Domain-Specific Semantic RAG**](https://github.com/Usamaniaz219/domain-specific-semantic-rag) | A RAG system with query transformation, semantic routing, and hybrid retrieval. | Hybrid search · Reranking · Multi-LLM |
-| [**Virtual Try-On**](https://github.com/Usamaniaz219/virtual-tryon_project) | A full-stack app that puts clothing onto a person's photo. | Next.js · FastAPI · ComfyUI · GroundingDINO + SAM |
+| [**Virtual Try-On**](https://github.com/Usamaniaz219/virtual-tryon_project) | Swaps a garment in a person photo: GroundingDINO + SAM find the clothing from a text prompt, and a ComfyUI workflow composites the new one. | Next.js · FastAPI · ComfyUI · GroundingDINO + SAM |
+| [**Autonomous Document Processing Agent**](https://github.com/Usamaniaz219/digital_employ_agent) | Watches a folder, decides actions with rule-based reasoning, gates them behind human approval, and writes to an Obsidian vault. | Python · SQLite · Human-in-the-loop · CI |
 
 ## Tech stack
 
@@ -42,7 +43,7 @@ I build production-minded AI systems, from document-grounded chat and multi-agen
 ## Currently
 
 - 🌱 Building remote **MCP servers** and MCP apps for Claude and ChatGPT
-- 📚 Going deeper on AI deployment engineering and production Git workflows
+- 📚 Going deeper on [AI deployment engineering](https://github.com/Usamaniaz219/ai_deployment_engineering) and [Linux operations for AI services](https://github.com/Usamaniaz219/linux_ai_systems_lab)
 
 ---
 
