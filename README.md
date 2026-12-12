@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://usamaniaz219.github.io"><img src="https://img.shields.io/badge/Portfolio-usamaniaz219.github.io-0A66C2?style=flat&logo=astro&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/usamaniaz219"><img src="https://img.shields.io/badge/LinkedIn-Usama%20Ahmad-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/usama-ahmad-85b509136"><img src="https://img.shields.io/badge/LinkedIn-Usama%20Ahmad-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ahmadusama34@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
